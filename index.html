@@ -52,6 +52,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(11,13,11,.95);border-bot
 .checks li::before{content:"✓";color:var(--green);font-weight:800;flex:0 0 auto}
 .price-box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:24px}
 .price-label{font-size:14px;color:var(--muted);font-weight:600}
+.price-old{font-size:19px;color:var(--muted);text-decoration:line-through;font-weight:600;margin-top:6px}
 .price-now{font-size:44px;font-weight:800;line-height:1.05;margin-top:2px}
 .price-now small{font-size:16px;color:var(--muted);font-weight:600}
 .price-note{font-size:13.5px;color:var(--muted);margin-top:4px}
@@ -117,7 +118,8 @@ h2{font-size:clamp(26px,3.6vw,36px);line-height:1.15;margin:0 0 12px;font-weight
 .kit{background:var(--panel);border:1px solid var(--green);border-radius:var(--radius);padding:22px;position:relative;text-align:left;color:var(--text);width:100%;cursor:pointer;font-family:inherit}
 .kit h3{font-size:21px;margin:0 0 6px;line-height:1.2;font-weight:800}
 .kit p{color:var(--muted);margin:0;line-height:1.55;font-size:14.5px}
-.kit-price{margin:16px 0 2px;font-size:36px;font-weight:800;line-height:1}
+.kit-old{margin-top:16px;font-size:17px;color:var(--muted);text-decoration:line-through;font-weight:600}
+.kit-price{margin:2px 0 2px;font-size:36px;font-weight:800;line-height:1}
 .kit small{color:var(--muted);font-size:13.5px}
 .checkout-box{margin-top:18px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .checkout-box b{font-size:18px}
@@ -197,7 +199,8 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:
 
       <div class="price-box">
         <span class="price-label">Compre 1 e leve 2 (o par completo)</span>
-        <div class="price-now">R$ 99,90 <small>· sai R$ 49,95 cada uma</small></div>
+        <div class="price-old">De R$ 147,00</div>
+        <div class="price-now">R$ 99,90</div>
         <div class="price-note">Pix, cartão de crédito ou boleto · Frete grátis</div>
         <div class="sizes">
           <label>Escolha seu tamanho</label>
@@ -303,11 +306,11 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:
   <p class="lead">Você paga 1 e recebe 2. Uma pra cada joelho — ou uma usando e a outra de reserva. Frete grátis pra todo o Brasil.</p>
 
   <div class="kits" id="kits">
-    <button class="kit active" data-qty="2" data-price="99.90" type="button"><h3>Leve 2 — compre 1, leve 2</h3><p>O par completo, no tamanho que você escolheu. A segunda unidade vai grátis no kit.</p><div class="kit-price">R$ 99,90</div><small>R$ 49,95 por unidade · Frete grátis · Troca de tamanho sem custo</small></button>
+    <button class="kit active" data-qty="2" data-price="99.90" type="button"><h3>Leve 2 — compre 1, leve 2</h3><p>O par completo, no tamanho que você escolheu. A segunda unidade vai grátis no kit.</p><div class="kit-old">De R$ 147,00</div><div class="kit-price">R$ 99,90</div><small>Frete grátis · Troca de tamanho sem custo</small></button>
   </div>
 
   <div class="checkout-box">
-    <div><b id="checkoutTitle">Kit com 2 joelheiras · Tamanho G</b><span id="checkoutSub">Total: R$ 99,90 · Frete grátis</span></div>
+    <div><span style="text-decoration:line-through;color:var(--muted);font-size:14px;font-weight:600">De R$ 147,00</span><b id="checkoutTitle" style="display:block">Kit com 2 joelheiras · Tamanho G</b><span id="checkoutSub">Total: R$ 99,90 · Frete grátis</span></div>
     <a class="btn" id="buyBtn" href="https://pay.kaiross.com.br/FsXDsccTApMB" target="_blank" rel="noopener" style="padding:16px 28px;font-size:17px">Finalizar compra</a>
   </div>
   <p style="color:var(--muted);font-size:13.5px;margin-top:14px">Pagamento em Pix, cartão de crédito ou boleto. Qualquer dúvida, chama a gente no Instagram <b style="color:var(--text)">@cliqu_eleve</b>.</p>
@@ -338,6 +341,7 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:
 
 <!-- FINAL -->
 <section class="final"><div class="wrap">
+  <div class="price-old" style="font-size:21px;margin:0 0 4px">De R$ 147,00</div>
   <h2>2 joelheiras por R$ 99,90</h2>
   <p>Frete grátis pra todo o Brasil e troca de tamanho sem custo. Se o seu joelho anda te limitando, vale o teste.</p>
   <a class="btn" href="https://pay.kaiross.com.br/FsXDsccTApMB" target="_blank" rel="noopener" style="font-size:17px;padding:16px 30px">Garantir meu kit</a>
@@ -350,7 +354,7 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:
 </div></footer>
 
 <div class="sticky" id="stickyBar">
-  <div class="sp"><b id="stickyPrice">R$ 99,90</b><span id="stickyKit">Kit com 2 · Tam. G</span></div>
+  <div class="sp"><span style="text-decoration:line-through;color:var(--muted);font-size:12.5px;font-weight:600">R$ 147,00</span><b id="stickyPrice">R$ 99,90</b><span id="stickyKit">Kit com 2 · Tam. G</span></div>
   <a class="btn" href="https://pay.kaiross.com.br/FsXDsccTApMB" target="_blank" rel="noopener">Comprar agora</a>
 </div>
 <div class="toast" id="toast">Tamanho atualizado</div>
