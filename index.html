@@ -307,10 +307,10 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:
   </div>
 
   <div class="checkout-box">
-    <div><b id="checkoutTitle">Kit com 2 joelheiras · Tamanho G</b><span id="checkoutSub">Total: R$ 99,90 · Frete grátis · Pagamento no site oficial da oferta</span></div>
+    <div><b id="checkoutTitle">Kit com 2 joelheiras · Tamanho G</b><span id="checkoutSub">Total: R$ 99,90 · Frete grátis</span></div>
     <a class="btn" id="buyBtn" href="https://pay.kaiross.com.br/FsXDsccTApMB" target="_blank" rel="noopener" style="padding:16px 28px;font-size:17px">Finalizar compra</a>
   </div>
-  <p style="color:var(--muted);font-size:13.5px;margin-top:14px">O pagamento é feito na página oficial da oferta, em Pix, cartão de crédito ou boleto. Qualquer dúvida, chama a gente no Instagram <b style="color:var(--text)">@cliqu_eleve</b>.</p>
+  <p style="color:var(--muted);font-size:13.5px;margin-top:14px">Pagamento em Pix, cartão de crédito ou boleto. Qualquer dúvida, chama a gente no Instagram <b style="color:var(--text)">@cliqu_eleve</b>.</p>
 </div></section>
 
 <!-- DEPOIMENTOS -->
@@ -332,7 +332,7 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:
     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Serve pra qual tipo de desconforto?</button><div class="faq-a"><p>Ela foi feita pra dar suporte e conforto em desconfortos gerais do joelho, no esporte e no dia a dia. Se a dor persistir ou piorar, procure um médico ou fisioterapeuta.</p></div></div>
     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Tem lado certo?</button><div class="faq-a"><p>Não. Ela se ajusta ao joelho direito e ao esquerdo do mesmo jeito — por isso o kit com 2 unidades resolve os dois lados.</p></div></div>
     <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Como escolho o tamanho? E se não servir?</button><div class="faq-a"><p>Use a calculadora de tamanho aqui da página: a faixa de peso resolve pra maioria das pessoas. Se mesmo assim não servir, a gente manda outro tamanho sem custo.</p></div></div>
-    <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Comprar aqui é seguro? É confiável?</button><div class="faq-a"><p>Sim, é confiável. Pode comprar tranquilo: o pagamento é feito na página oficial da oferta, seus dados ficam protegidos e não são compartilhados. Se preferir tirar alguma dúvida antes, fala com a CliqueLeve no Instagram @cliqu_eleve.</p></div></div>
+    <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Comprar aqui é seguro? É confiável?</button><div class="faq-a"><p>Sim, é confiável. Pode comprar tranquilo: seus dados ficam protegidos e não são compartilhados. Se preferir tirar alguma dúvida antes, fala com a CliqueLeve no Instagram @cliqu_eleve.</p></div></div>
   </div>
 </div></section>
 
@@ -361,7 +361,7 @@ var state={size:'G',qty:2,price:99.90};
 function fmt(v){return 'R$ '+v.toFixed(2).replace('.',',');}
 function updateCheckout(){
   document.getElementById('checkoutTitle').textContent='Kit com '+state.qty+' joelheiras · Tamanho '+state.size;
-  document.getElementById('checkoutSub').textContent='Total: '+fmt(state.price)+' · Frete grátis · Pagamento no site oficial da oferta';
+  document.getElementById('checkoutSub').textContent='Total: '+fmt(state.price)+' · Frete grátis';
   document.getElementById('stickyPrice').textContent=fmt(state.price);
   document.getElementById('stickyKit').textContent='Kit com '+state.qty+' · Tam. '+state.size;
 }
@@ -400,4 +400,3 @@ updateCheckout();
 </script>
 </body>
 </html>
-
